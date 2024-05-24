@@ -8,3 +8,5 @@
 * [DCard 中大型男用玩具](https://www.dcard.tw/f/sex/p/240506040)
 * [DCard 男性情趣用品](https://www.dcard.tw/f/sex/p/239827183)
 * [DCard 遲射復健之真人比例名器微開箱](https://www.dcard.tw/f/sex/p/242652540)
+    * 影片 -- https://lurl.cc/IKV4Y
+
