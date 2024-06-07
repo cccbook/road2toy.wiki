@@ -8,7 +8,7 @@
 
 或者更精確地用英文陳述:
 
-> Is there an artificial vagina that is better than real one ?
+> Is there an artificial vagina that is better than a real one ?
 
 先講我的結論：我認為是有的，而且現在就有，不需要等到未來更好的科技 ...
 
