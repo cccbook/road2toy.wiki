@@ -38,7 +38,7 @@
 為了確認狀況，我上去 [衛服部疾病管制局的傳染病統計資料查詢系統](https://nidss.cdc.gov.tw/Home/Index) ，查詢『淋病』和『梅毒』兩個疾病，2005 年到 2024 年的統計狀況，
 以下是查詢結果
 
-## 梅毒
+## 淋病
 
 ![](./img/gonorrhea1.png)
 
@@ -46,7 +46,7 @@
 
 ![](./img/gonorrhea3.png)
 
-## 淋病
+## 梅毒
 
 ![](./img/Syphilis1.png)
 
