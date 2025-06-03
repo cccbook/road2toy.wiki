@@ -156,3 +156,5 @@
 * [一夜情、約跑、無套後好不安怎麼辦？顧家醫療告訴你不安全性行為前、中、後性病預防方式](https://drbird.tw/education-overview/sti/precaution-of-unsafe-sex)
 * [認識 HIV: 其他性病們](https://knowhiv.org/know/stds)
 * [關於 Doxy PEP](https://www.nyc.gov/assets/doh/downloads/pdf/std/doxy-pep-one-pager-ch.pdf)
+* [衛服部疾病管制局的傳染病統計資料查詢系統](https://nidss.cdc.gov.tw/Home/Index)
+    * 查詢『梅毒，淋病』
