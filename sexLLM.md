@@ -37,3 +37,5 @@
 * [目前最佳的小型未审查模型？](https://llminfo.tech/posts/1f17q3d/)
 * [解锁AI的黑暗面：与无约束的 AI 模型交谈](https://blog.kitlau.dev/posts/unleashing-ais-dark-side-exploring-uncensored-ai-models/)
 * [Huggingface: LLMs UNCENSORED](https://huggingface.co/collections/Umbra-AI/llms-uncensored-6531951e548eae0c99f4a534)
+* https://atlassc.net/2025/01/15/uncensored-llms-on-ollama
+
