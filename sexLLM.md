@@ -34,6 +34,6 @@
 * [Uncensor any LLM with abliteration](https://huggingface.co/blog/mlabonne/abliteration)
 * https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard (無禁忌 LLM 排行榜）
 * https://openugi.com/  (無禁忌 LLM 排行榜）
-
+* [目前最佳的小型未审查模型？](https://llminfo.tech/posts/1f17q3d/)
 
 
