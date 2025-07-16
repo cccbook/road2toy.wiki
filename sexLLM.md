@@ -31,3 +31,5 @@
 * 線上試用
     * https://app.anakin.ai/discover
 * https://llm-explorer.com/list/?uncensored
+* [Uncensor any LLM with abliteration](https://huggingface.co/blog/mlabonne/abliteration)
+
