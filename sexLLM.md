@@ -35,5 +35,5 @@
 * https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard (無禁忌 LLM 排行榜）
 * https://openugi.com/  (無禁忌 LLM 排行榜）
 * [目前最佳的小型未审查模型？](https://llminfo.tech/posts/1f17q3d/)
-
+* [解锁AI的黑暗面：与无约束的 AI 模型交谈](https://blog.kitlau.dev/posts/unleashing-ais-dark-side-exploring-uncensored-ai-models/)
 
