@@ -16,6 +16,7 @@
 
 那麼你就可以使用『 Dolphin 海豚系列的語言模型』 ....
 
+當然，除了海豚系列以外，還有 珊曼莎系列，目標是創建一個虛擬女友 ....
 
 ## 參考文獻
 
@@ -27,3 +28,6 @@
 * Sammantha LLM
     * https://huggingface.co/blog/Andyrasika/samantha-and-mistral-7b
     * [认识萨曼莎 - 利用llama和自己的对话训练一个拟人模型](https://zhuanlan.zhihu.com/p/634428546)
+* 線上試用
+    * https://app.anakin.ai/discover
+    * 
