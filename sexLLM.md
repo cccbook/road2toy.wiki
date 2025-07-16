@@ -39,5 +39,5 @@
 * [Huggingface: LLMs UNCENSORED](https://huggingface.co/collections/Umbra-AI/llms-uncensored-6531951e548eae0c99f4a534)
 * https://atlassc.net/2025/01/15/uncensored-llms-on-ollama
 * [Top 10 Uncensored LLMs You Can Run on a Laptop](https://analyticsindiamag.com/ai-features/top-10-uncensored-llms-you-can-run-on-a-laptop/)
-
+* [Decoding Uncensored LLM: Understanding the Future of Unfiltered AI](https://roundtheworldnews.com/decoding-uncensored-llm-understanding-the-future/)
 
