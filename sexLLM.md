@@ -30,4 +30,4 @@
     * [认识萨曼莎 - 利用llama和自己的对话训练一个拟人模型](https://zhuanlan.zhihu.com/p/634428546)
 * 線上試用
     * https://app.anakin.ai/discover
-    * 
+* https://llm-explorer.com/list/?uncensored
