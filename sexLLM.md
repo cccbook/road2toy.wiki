@@ -38,4 +38,6 @@
 * [解锁AI的黑暗面：与无约束的 AI 模型交谈](https://blog.kitlau.dev/posts/unleashing-ais-dark-side-exploring-uncensored-ai-models/)
 * [Huggingface: LLMs UNCENSORED](https://huggingface.co/collections/Umbra-AI/llms-uncensored-6531951e548eae0c99f4a534)
 * https://atlassc.net/2025/01/15/uncensored-llms-on-ollama
+* [Top 10 Uncensored LLMs You Can Run on a Laptop](https://analyticsindiamag.com/ai-features/top-10-uncensored-llms-you-can-run-on-a-laptop/)
+
 
