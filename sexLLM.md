@@ -1,8 +1,26 @@
 # 調查：性愛語言模型
 
+今日的語言模型幾乎都有『道德限制』 ...
+
+那麼，有沒有那種沒道德限制的語言模型呢？
+
+有的，像是 Dolphin 海豚系列的語言模型，目標就是成為百無禁忌的語言模型 ...
+
+所以，如果你要做
+
+1. 性愛模型
+2. 虛擬女友
+3. 角色扮演
+4. 黑暗知識 
+5. ....
+
+那麼你就可以使用『 Dolphin 海豚系列的語言模型』 ....
+
+
 ## 參考文獻
 
-
+* [Top 10 Uncensored LLMs You Can Try Now](https://anakin.ai/blog/uncensored-llms/)
+* [LLM Recommendation for Erotic Roleplay](https://www.reddit.com/r/LocalLLaMA/comments/1ge2fzf/llm_recommendation_for_erotic_roleplay/)
 * Dolphin LLM
     * [让模型畅所欲言不再Say No丨专访 Dolphin 开源模型作者 Eric Hartford](https://zhuanlan.zhihu.com/p/685143855)
     * https://huggingface.co/collections/QuixiAI/dolphin-30-677ab47f73d7ff66743979a3
