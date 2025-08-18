@@ -55,3 +55,6 @@
 
 Google Ai Studio
 
+* https://aistudio.google.com/prompts/1X_6UlW_ZIbeqQCnxd1dz2Z0Q_MLqIpmo
+    * 分享版 -- https://aistudio.google.com/app/prompts/1X_6UlW_ZIbeqQCnxd1dz2Z0Q_MLqIpmo
+
