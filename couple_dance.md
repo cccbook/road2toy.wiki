@@ -22,4 +22,7 @@
 
 * 雙人瑜珈最接近夫妻之舞的概念，但是沒有舞蹈動作(不像舞昀瑜珈），只有瑜珈
     * https://www.youtube.com/playlist?list=PLZGnAhii0wHwF4189g3AsCYPMvTL_VnZW
+* 有些色情片有類似的概念，但是太過強調性愛，像是
+    * https://www.xvideos.com/video.hehctmf3f4b/couple_doing_yoga_in_backyard_before_sex
+
 
